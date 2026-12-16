@@ -1,4 +1,4 @@
-
+/* Ravzakurt.dev — tema, mobil menü ve site içi arama */
 (function () {
   'use strict';
 
@@ -29,26 +29,28 @@
     });
   }
 
-  /* ---------- Mobil menü ---------- */
+  /* ---------- Menü paneli ---------- */
   var menuBtn = document.getElementById('menu-toggle');
-  var nav = document.getElementById('site-nav');
+  var panel = document.getElementById('menu-panel');
 
   function closeMenu() {
-    if (!nav || !menuBtn) return;
-    nav.classList.remove('open');
+    if (!panel || !menuBtn) return;
+    panel.hidden = true;
     menuBtn.setAttribute('aria-expanded', 'false');
   }
 
-  if (menuBtn && nav) {
-    menuBtn.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', String(open));
+  if (menuBtn && panel) {
+    menuBtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var willOpen = panel.hidden;
+      panel.hidden = !willOpen;
+      menuBtn.setAttribute('aria-expanded', String(willOpen));
     });
-    nav.addEventListener('click', function (e) {
+    panel.addEventListener('click', function (e) {
       if (e.target.closest('a')) closeMenu();
     });
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 860) closeMenu();
+    document.addEventListener('click', function (e) {
+      if (!panel.hidden && !panel.contains(e.target)) closeMenu();
     });
   }
 
