@@ -1,0 +1,5 @@
+# Güvenlik açığı bildirimi / Security vulnerability reports
+Contact: mailto:ravzakurtiletisim@gmail.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://ravzakurt.dev/.well-known/security.txt

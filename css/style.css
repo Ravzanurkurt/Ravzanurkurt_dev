@@ -441,3 +441,23 @@ body.no-scroll { overflow: hidden; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .t-line { opacity: 1; }
 }
+/* ===== Dil düğmesi (TR / EN) ===== */
+.lang-btn {
+  display: inline-flex; align-items: center; gap: 4px;
+  height: 44px; min-width: 44px; padding: 0 10px;
+  border: 0; border-radius: 12px; background: transparent;
+  color: var(--muted); font: 600 13px 'Space Grotesk', sans-serif; letter-spacing: .04em; cursor: pointer;
+  transition: background .3s ease, color .3s ease;
+}
+.lang-btn:hover { background: var(--accent-soft); color: var(--accent-strong); }
+.lang-opt { opacity: .5; transition: opacity .2s ease, color .2s ease; }
+.lang-sep { opacity: .3; }
+:root:not([lang="en"]) .lang-opt[data-l="tr"],
+:root[lang="en"] .lang-opt[data-l="en"] { opacity: 1; color: var(--accent-strong); }
+@media (max-width: 400px) { .lang-btn { padding: 0 6px; min-width: 40px; } }
+
+/* 4 kartlık ızgara (iletişim kanalları) */
+.grid-4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+
+/* 404 terminal satırındaki hata işareti */
+.t-line .err { color: #FF6B6B; margin-right: 8px; }
