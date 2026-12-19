@@ -144,8 +144,7 @@
     { t: 'Güvenlik laboratuvarı çalışmaları', d: 'İzole sanal ortamlarda yaptığım pratikler.', te: 'Security lab work', de: 'Practice I do in isolated virtual environments.', url: 'projects.html#laboratuvar', kw: 'pentest ag taramasi zafiyet analizi network scanning vulnerability' },
     { t: 'Blog', d: 'Web geliştirme ve siber güvenlik notları.', te: 'Blog', de: 'Web development and cybersecurity notes.', url: 'blog.html', kw: 'not yazi makale notes posts' },
     { t: 'Blog konu başlıkları', d: 'Siber güvenlik, web geliştirme ve öğrenme notları.', te: 'Blog topics', de: 'Cybersecurity, web development and learning notes.', url: 'blog.html#konular', kw: 'kategori categories' },
-    { t: 'İletişim', d: 'E-posta, LinkedIn ve GitHub üzerinden ulaş.', te: 'Contact', de: 'Reach me via email, LinkedIn and GitHub.', url: 'contact.html', kw: 'mail eposta email linkedin github yaz ulas' },
-    { t: 'CV (PDF)', d: 'Özgeçmişimi indir.', te: 'CV (PDF)', de: 'Download my CV.', url: 'img/files/cv.pdf', kw: 'ozgecmis cv resume indir download' }
+    { t: 'İletişim', d: 'E-posta, LinkedIn ve GitHub üzerinden ulaş.', te: 'Contact', de: 'Reach me via email, LinkedIn and GitHub.', url: 'contact.html', kw: 'mail eposta email linkedin github yaz ulas' }
   ];
 
   function norm(str) {
